@@ -280,3 +280,10 @@ Everything worked out fine!! :D
 ***
 ### Requests
 The requests option is a future feature it is not finished!!!
+
+
+***
+**Admin user:**
+(Case sensitive)
+Username: admin
+password: admin
