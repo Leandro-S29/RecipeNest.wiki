@@ -122,3 +122,161 @@ Lastly we have the Logout option
 ![imagem](https://github.com/user-attachments/assets/398511d9-c16e-4d7a-af6c-4546b21af409)
 
 This is a very simple one, it will only Logout your account :D 
+***
+
+
+***
+## How to use as an Admin
+
+***
+All of the other features work exactly the same but when you log in as an admin you will see that you can now acces the admin page
+
+![imagem](https://github.com/user-attachments/assets/598146d4-de6e-4f57-ad31-c15cdb8826bb)
+
+So go ahead and open that page
+
+![imagem](https://github.com/user-attachments/assets/983d7763-c86f-4013-97f3-5063483f2a88)
+
+this is the user menu where the user will be able to manage the website let's go to each option one by one starting with the recipes.
+
+***
+### Managing Recipes
+To test this feature we are going to create a recipe to do that Click on the green button on top of the menu with the "+" sign
+
+![imagem](https://github.com/user-attachments/assets/b2646422-c909-4aef-aaea-b9c273c2e0ec)
+
+Now a form will appear with the required fields to create a recipe fill it in with some data 
+
+![imagem](https://github.com/user-attachments/assets/38240c62-2828-4592-a3e4-57e223a5da13)
+
+The name and category field need to be filled with an ID
+
+![imagem](https://github.com/user-attachments/assets/66dfe4ef-8e17-4f88-b6f4-b41bd094164c)
+
+you can then add the recipe or cancel, but right now we want to add it
+this will send you back to the recipes list, now find the recipe you just created
+
+![imagem](https://github.com/user-attachments/assets/ef7f3ded-1fca-462e-8aaf-f9c872d9f2c1)
+
+Once you find it press the edit button. 
+
+![imagem](https://github.com/user-attachments/assets/bd1411c0-02c4-4bdb-a684-03e02a42e61f)
+
+In here you can edit these fields, but that's not what we want right now so click continue
+You should now be seing another list, this time of ingredients but it is empty thats because we just created this recipe
+
+![imagem](https://github.com/user-attachments/assets/e8ea49d8-e89b-4255-a990-ad9797f2236d)
+
+So lets add some ingredient, press the green button on top
+
+![imagem](https://github.com/user-attachments/assets/361371d3-4d81-4fec-8970-41a61db1a816)
+
+this will open another form but this time is for the ingredient, the ingredient will need to be an id.
+again you can either cancel or add, so please go ahead and add the ingredient this will redirect you back to the ingredient list
+
+![imagem](https://github.com/user-attachments/assets/3854cdb0-8029-4787-bc6f-b7257f9931d2)
+
+please press continue again.
+Now similar to the ingredients we have an empty list but for instructions, so let's repeat the proccess 
+
+![imagem](https://github.com/user-attachments/assets/c061c387-8f98-4427-848f-92cd1b66c628)
+
+![imagem](https://github.com/user-attachments/assets/c0a41099-34cc-450d-9fbd-871935d3118d)
+
+![imagem](https://github.com/user-attachments/assets/240985c0-28b4-466d-b9d6-445cabdf6dda)
+
+And once you have created all of the instructions to your recipe save all the changes you made.
+This will send you back to the recipes list. 
+Now that we have our recipe all setup lets go check on it go to the recipes option and look for your recipe
+
+![imagem](https://github.com/user-attachments/assets/840a109b-0798-4698-95f7-49e497c9f336)
+
+As we can see our recipe its working fine (except for the image but we didn't put a real url so it is expected)
+Now we can delete it go back to the recipes list in the admin menu and look for your recipe.
+
+![imagem](https://github.com/user-attachments/assets/ea95287e-fa3e-458c-9e2a-143e2a0f968c)
+
+Click on delete and watch how it ceases to exist :(
+
+***
+
+### Categories
+Similar to the recipes we can also add/delete/edit Categories.
+It's really similar but lets look how to do it either way:
+Press the green button to add a categorie
+
+![imagem](https://github.com/user-attachments/assets/081c6bdf-8095-48c3-be6d-14e5620bf290)
+
+Write a name for your new category and add it
+
+![imagem](https://github.com/user-attachments/assets/74da37ab-9ddd-4524-9661-a7aff85b6532)
+
+As you can see it was a success. 
+
+![imagem](https://github.com/user-attachments/assets/f90ea786-2d82-4d99-98b6-620f9e4f2029)
+
+if you got the name wrong you can always edit it.
+
+![imagem](https://github.com/user-attachments/assets/ad6b03d3-69a8-4df7-8a7b-06665417448a)
+
+But for testing purposes let's delete it
+
+![imagem](https://github.com/user-attachments/assets/01695897-3278-433d-a0d2-fe72cb9ac814)
+
+![imagem](https://github.com/user-attachments/assets/f0bffe1c-2a45-4a5a-8dec-695eea4ea63d)
+
+:(
+
+***
+
+### Ingredients
+Moving on into the ingredients things are still very similar to the other admin features
+We have a similar menu for ingredients
+
+![imagem](https://github.com/user-attachments/assets/b4594f31-ebe1-4156-ad5e-f059bcb53218)
+
+Where we can add/delete/edit ingredients 
+To add an ingredient we just have to write it's name and add it 
+
+![imagem](https://github.com/user-attachments/assets/d82086c9-f92c-45ed-9886-88cae711b96c)
+
+![imagem](https://github.com/user-attachments/assets/cb26ba00-4822-4e65-9f65-ad77e50881d2)
+
+we can also:
+Edit it:
+
+![imagem](https://github.com/user-attachments/assets/bde0efdd-61c4-4737-8174-75b575d17e82)
+
+Or delete it:
+
+![imagem](https://github.com/user-attachments/assets/d9edf002-2e72-45c2-b506-c8ee6ab03d19)
+
+***
+
+### Users
+As an Admin we can also manage the users of our website 
+
+![imagem](https://github.com/user-attachments/assets/e4131c08-17c4-4169-9f2c-c39e021f2c38)
+
+As you can see we can edit or delete this users but we cannot create, every user creates a user for themselves
+lets edit the test user!
+
+![imagem](https://github.com/user-attachments/assets/8eeb815c-5946-4867-a536-a4f5cbe0183c)
+
+We can change it's Username and email but for this example I will just change the username from 'teste' to 'client'
+
+![imagem](https://github.com/user-attachments/assets/90f0019b-e44b-4a1e-8b2d-673d879c3544)
+
+Now we can save our changes and check if everything went well
+
+![imagem](https://github.com/user-attachments/assets/685b2db5-37c5-428e-9bad-fbeae3bf97bf)
+
+As we can see it worked!
+Now let's delete it!!!
+
+![imagem](https://github.com/user-attachments/assets/7c6e69c1-3c74-48cd-aa5f-c10782371453)
+
+Everything worked out fine!! :D
+***
+### Requests
+The requests option is a future feature it is not finished!!!
